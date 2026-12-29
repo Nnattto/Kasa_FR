@@ -1,0 +1,15 @@
+@use "variables";
+@use "header";
+@use "footer";
+@use "layout";
+
+*, *::before, *::after {
+    box-sizing: border-box;
+}
+
+body {
+    color: variables.$color-black;
+    font-family: variables.$font-main;
+    font-weight: 500;
+    margin: 0;
+}

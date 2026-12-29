@@ -1,0 +1,25 @@
+@use "variables";
+
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    max-width: 1440px;
+    width: 100%;
+    margin: 0 auto;
+    padding-top: 45px;
+    padding-left: 100px;
+    padding-right: 100px;
+}
+
+.header__nav {
+    display: flex;
+    gap: 57px;
+    a {
+        text-decoration: none;
+        color: variables.$color-black;
+        &.active {
+            text-decoration: underline;
+        }
+    }
+}
