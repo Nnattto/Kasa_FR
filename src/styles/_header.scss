@@ -17,6 +17,7 @@
     gap: 57px;
     a {
         text-decoration: none;
+        font-size: 24px;
         color: variables.$color-black;
         &.active {
             text-decoration: underline;

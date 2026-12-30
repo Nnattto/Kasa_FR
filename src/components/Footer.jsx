@@ -1,4 +1,4 @@
-import logo from '../assets/LOGO_blanc.svg';
+import logo from "../assets/LOGO_blanc.svg";
 
 function Footer() {
     return (

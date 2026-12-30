@@ -1,16 +1,56 @@
-# React + Vite
+# Kasa
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Site de location d'appartements entre particuliers, développé avec React.
 
-Currently, two official plugins are available:
+## Installation
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+```bash
+npm install
+npm start
+```
 
-## React Compiler
+L'application est disponible sur http://localhost:5173.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## Technologies
 
-## Expanding the ESLint configuration
+- React (Vite)
+- React Router
+- Sass
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## Structure du projet
+
+- `src/components/` : composants réutilisables (Header, Footer, Layout, Banner, Card…)
+- `src/pages/` : une page par route (Home, About, Logement, NotFound)
+- `src/data/` : données des logements (`logements.json`)
+- `src/styles/` : fichiers Sass (un partial par composant)
+- `src/Router.jsx` : toutes les routes de l'application
+
+## Routes
+
+| Chemin | Page |
+|---|---|
+| `/` | Accueil |
+| `/a-propos` | À propos |
+| `/logement/:id` | Fiche d'un logement |
+| `*` | Page 404 |
+
+## Composants
+
+### Banner
+
+Bannière avec une image assombrie et un texte facultatif.
+
+| Prop | Type | Obligatoire | Description |
+|---|---|---|---|
+| `image` | string | oui | Chemin de l'image de fond |
+| `text` | string | non | Texte affiché au centre de la bannière |
+
+### Card
+
+Carte cliquable d'un logement, qui mène à sa fiche.
+
+| Prop | Type | Obligatoire | Description |
+|---|---|---|---|
+| `id` | string | oui | Identifiant du logement, utilisé pour le lien `/logement/:id` |
+| `title` | string | oui | Titre affiché sur la carte |
+| `cover` | string | oui | URL de l'image de couverture |

@@ -1,5 +1,5 @@
 import { NavLink } from "react-router";
-import logo from '../assets/LOGO_Corail.svg';
+import logo from "../assets/LOGO_Corail.svg";
 
 function Header() {
     return (

@@ -2,6 +2,9 @@
 @use "header";
 @use "footer";
 @use "layout";
+@use "banner";
+@use "card";
+@use "gallery";
 
 *, *::before, *::after {
     box-sizing: border-box;

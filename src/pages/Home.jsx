@@ -1,4 +1,18 @@
+import logements from "../data/logements.json";
+import Banner from "../components/Banner";
+import bannerImg from "../assets/falaise_home.webp";
+import Card from "../components/Card";
+
 function Home() {
-    return <h1>Accueil</h1>;
+    return (
+        <div>
+            <Banner image={bannerImg} text="Chez vous, partout et ailleurs" />
+            <section className="gallery">
+                {logements.map((logement) => (
+                    <Card key={logement.id} id={logement.id} title={logement.title} cover={logement.cover}/>
+                ))}
+            </section>
+        </div>
+    );
 }
 export default Home
